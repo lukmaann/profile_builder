@@ -7,6 +7,12 @@
 - Verified the existing X account (@lukmaannadaf) and aligned its display name and bio with the IAM-focused LinkedIn profile.
 - Saved a 225-character X draft; it remains unpublished pending review.
 
+## 2026-12-13 — First X post published
+
+- Published the user-approved IAM introduction from @lukmaannadaf.
+- Verified the exact post appeared at the top of the profile timeline.
+- Archived the text, publication time, and URL in posts/x/published/ and state/x-profile.json.
+
 ## 2026-12-13 — LinkedIn reference alignment
 
 - Reviewed the signed-in LinkedIn headline, About section, top skills, career direction, and Open to Work settings as the reference for a consistent IAM identity.

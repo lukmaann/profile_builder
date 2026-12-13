@@ -13,11 +13,11 @@
   },
   "posts": [
     {
-      "draft_file": "posts/x/drafts/0001-iam-introduction.md",
-      "status": "Draft pending user approval",
+      "published_file": "posts/x/published/2026-12-13-iam-introduction.md",
+      "status": "Published and verified in profile timeline",
       "character_count": 225,
-      "published_url": null,
-      "published_at": null
+      "published_url": "https://x.com/lukmaannadaf/status/2132110287042236447",
+      "published_at": "2026-12-13T19:18:24+05:30"
     }
   ],
   "history": [
@@ -33,9 +33,14 @@
       "date": "2026-12-13",
       "action": "Prepared a concise IAM introduction post; left unpublished pending approval of the exact wording.",
       "file": "posts/x/drafts/0001-iam-introduction.md"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:18 Asia/Kolkata",
+      "action": "Published the user-approved IAM introduction post and verified it appeared at the top of the account timeline.",
+      "published_url": "https://x.com/lukmaannadaf/status/2132110287042236447",
+      "file": "posts/x/published/2026-12-13-iam-introduction.md"
     }
   ],
-  "attention_items": [
-    "Review and approve the exact draft before publishing."
-  ]
+  "attention_items": []
 }
