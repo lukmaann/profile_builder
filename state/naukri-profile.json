@@ -1,0 +1,144 @@
+{
+  "platform": "Naukri.com",
+  "account_owner": "Lukmaan Dastgir Nadaf",
+  "last_verified": "2026-12-13",
+  "profile_status": "Resume uploaded and verified in Naukri UI",
+  "resume": {
+    "filename": "latest_resume.pdf",
+    "uploaded_on": "2026-12-13",
+    "status": "Latest reformatted version uploaded successfully; profile displays the filename and upload date",
+    "workspace_source": "resumes/general/latest/latest_resume.pdf",
+    "editable_source": "resumes/general/latest/latest_resume.docx"
+  },
+  "profile": {
+    "headline": "Security Managed Services Associate @ Accenture | Identity & Access Management (IAM) | Microsoft Entra ID | Active Directory | IAM Operations | User Lifecycle Management | Access Management | MFA | Conditional Access | PIM",
+    "summary": "Security Managed Services Associate at Accenture, supporting IAM operations for a global enterprise client. My work centers on Microsoft Entra ID and Active Directory administration: user lifecycle changes, user and group management, access administration, password resets, IAM requests, and basic directory troubleshooting including DNS. My Accenture Azure Security internship adds experience with Azure Policy, Terraform, and cloud governance, plus exposure to Entra ID RBAC, Conditional Access, PIM, and identity governance. I hold Microsoft Certified: Identity and Access Administrator Associate (SC-300) and Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500). My immediate goal is an IAM Engineer role, with a long-term path toward Identity Security Engineering and Identity Red Team specialization.",
+    "current_employment": {
+      "company": "Accenture",
+      "title": "Security Managed Services Associate",
+      "dates_as_shown_in_profile": "Aug 2026 to Present",
+      "description": "Provide day-to-day Identity and Access Management (IAM) operations support for an enterprise client using Microsoft Entra ID and Active Directory.\n\n• Create, modify, disable and delete user accounts based on service requests.\n• Manage user and group access as part of identity lifecycle administration.\n• Resolve IAM tickets and service requests, including password resets and account enablement or disablement.\n• Perform basic directory troubleshooting, including DNS resolution.\n• Record request outcomes and follow established operational processes.",
+      "top_skills": [
+        "Entra ID",
+        "Active Directory",
+        "Identity Access Management",
+        "User Management",
+        "Group Management",
+        "DNS"
+      ]
+    },
+    "key_skills": [
+      "Active Directory",
+      "Identity Access Management",
+      "Group Management",
+      "Access Management",
+      "Identity Lifecycle Management",
+      "DNS",
+      "User Management",
+      "User Provisioning",
+      "Password Management",
+      "Microsoft Entra",
+      "Cloud Security",
+      "Identity Governance",
+      "Azure Policy",
+      "Conditional Access"
+    ],
+    "it_skills": [
+      {"name": "Microsoft Entra", "experience": "0 years, 5 months"},
+      {"name": "Active Directory", "experience": "0 years, 5 months"}
+    ],
+    "certifications": [
+      {
+        "name": "Microsoft Certified: Identity and Access Administrator Associate (SC-300)",
+        "provider": "Microsoft",
+        "validity_as_shown": "Oct 2026 to Sep 2027",
+        "credential_url": "https://learn.microsoft.com/api/credentials/share/en-us/Lukmaan-2080/2259FC4D4B858841?sharingId=5AD8796346F34A28"
+      },
+      {
+        "name": "Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)",
+        "provider": "Microsoft",
+        "validity_as_shown": "Not mentioned",
+        "credential_url": null
+      }
+    ],
+    "preferred_roles": [
+      "Identity and Access Management Analyst",
+      "Identity and Access Management Engineer",
+      "Identity and Access Management Administrator"
+    ],
+    "existing_preferences_left_unchanged": {
+      "employment_type": "Full time",
+      "job_type": ["Permanent", "Contractual"],
+      "location": "Bangalore/Bengaluru",
+      "shift": "Flexible",
+      "preferred_annual_salary_in_profile": "₹10,00,000",
+      "current_salary_displayed": "₹0",
+      "notice_period": "1 Month"
+    }
+  },
+  "attention_items": [
+    "Current salary is displayed as ₹0; Lukmaan should confirm and update if inaccurate.",
+    "Preferred annual salary remains the pre-existing ₹10,00,000 and should be confirmed.",
+    "SC-500 validity dates and credential URL were not supplied; Naukri currently shows validity as Not mentioned.",
+    "The previous Lukmaan_Nadaf_Resume.pdf was replaced with latest_resume.pdf on 2026-12-13.",
+    "Older Accenture internship entries and software project descriptions remain unchanged; verify whether similarly dated internship entries are distinct before editing."
+  ],
+  "history": [
+    {
+      "date": "2026-12-13",
+      "time": "not captured",
+      "action": "Aligned Naukri headline, summary, key skills, and resume attachment with the reviewed LinkedIn IAM focus and career direction; the final PDF upload was verified.",
+      "fields_changed": [
+        "Resume headline",
+        "Profile summary",
+        "Key skills",
+        "Resume attachment"
+      ],
+      "file": "resumes/general/latest/latest_resume.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "not captured",
+      "action": "Updated the profile display name and resume name to Lukmaan Dastgir Nadaf.",
+      "fields_changed": [
+        "Profile display name",
+        "Resume name"
+      ],
+      "file": "resumes/general/latest/latest_resume.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "not captured",
+      "action": "Replaced the Naukri resume with the final Times New Roman, A4 version; success message and displayed filename/date verified.",
+      "fields_changed": [
+        "Resume attachment"
+      ],
+      "file": "resumes/general/latest/latest_resume.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "not captured",
+      "action": "Uploaded the revised one-page IAM resume PDF to Naukri; success message and displayed filename/date verified.",
+      "fields_changed": [
+        "Resume attachment"
+      ],
+      "file": "resumes/general/latest/latest_resume.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "not captured",
+      "action": "Optimized and saved Naukri profile for IAM Operations and IAM Engineer searches; verified saved state in profile UI.",
+      "fields_changed": [
+        "Resume headline",
+        "Profile summary",
+        "Current Accenture job title",
+        "Current Accenture job description",
+        "Key skills",
+        "IT skills",
+        "SC-300 title",
+        "SC-500 certification record",
+        "Preferred job roles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Lukmaan Dastgir Nadaf",
+  "headline": "Security Managed Services Associate at Accenture | IAM Operations | Microsoft Entra ID | Active Directory | User Lifecycle & Access Management | MFA | Conditional Access | PIM",
+  "contact_line": "Bengaluru, India | +91 91086 23716 | lukmaannadaf@gmail.com | linkedin.com/in/lukmaann",
+  "location": "",
+  "summary": "Security Managed Services Associate at Accenture, supporting enterprise IAM operations for a global client. Administer user lifecycles, users, groups, and access in Microsoft Entra ID and Active Directory; resolve password resets and IAM tickets and perform basic directory troubleshooting, including DNS. An Accenture Azure Security internship adds supporting experience in Azure Policy, Terraform, and cloud governance, with exposure to Entra ID RBAC, Conditional Access, PIM, and identity governance. Microsoft Certified: Identity and Access Administrator Associate (SC-300) and Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500). Immediate goal: IAM Engineer, progressing longer term toward Identity Security Engineering and Identity Red Team specialization.",
+  "skills": [
+    {"category": "Identity & Access Management", "items": "Microsoft Entra ID, Active Directory, IAM Operations, Identity Lifecycle Management, User and Group Administration, Account Provisioning, Access Administration, Password Resets, RBAC, MFA, Conditional Access, PIM, Identity Governance (Exposure)"},
+    {"category": "Cloud Security & Governance", "items": "Microsoft Azure, Azure Policy, Custom Policy Definitions, Policy-as-Code, Cloud Governance, Compliance, Defender for Cloud"},
+    {"category": "Automation & Scripting", "items": "Terraform, Git, GitHub, CI/CD, PowerShell (Basic), Python (Basic)"},
+    {"category": "Security Operations", "items": "Microsoft Sentinel, KQL, Security Monitoring, Log Analysis, Alert Triage"},
+    {"category": "Networking", "items": "Azure Virtual Networks, Network Security Groups, Private Endpoints, DNS Resolution"}
+  ],
+  "experience": [
+    {
+      "title": "Security Managed Services Associate",
+      "company": "Accenture",
+      "dates": "Aug 2026 - Present",
+      "location": "Bengaluru, India",
+      "bullets": [
+        "Support enterprise IAM operations for a global client using Microsoft Entra ID and Active Directory.",
+        "Create, modify, enable, disable, and delete user accounts; manage users, groups, and access as part of identity lifecycle administration.",
+        "Resolve IAM tickets and service requests, including password resets and account access changes, following established operational processes.",
+        "Perform basic directory troubleshooting, including DNS resolution, and record request outcomes."
+      ]
+    },
+    {
+      "title": "Azure Security Intern",
+      "company": "Accenture",
+      "dates": "Dec 2025 - May 2026",
+      "location": "Bengaluru, India",
+      "bullets": [
+        "Designed and deployed custom Azure Policy definitions and assignments with Terraform to enforce security, compliance, and governance standards.",
+        "Implemented and validated policy-as-code across resource groups and subscriptions; identified and remediated non-compliant resources.",
+        "Built and maintained CI/CD pipelines for repeatable deployment of Azure Policy configurations.",
+        "Supported Microsoft Entra ID RBAC assignments, Conditional Access policies, and Privileged Identity Management (PIM).",
+        "Analyzed security signals, policy violations, and vulnerability findings in Microsoft Sentinel and Defender for Cloud using KQL."
+      ]
+    }
+  ],
+  "certifications": [
+    {"name": "Microsoft Certified: Identity and Access Administrator Associate (SC-300)"},
+    {"name": "Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)"}
+  ],
+  "education": [
+    {"degree": "Master of Computer Applications (MCA)", "institution": "PES University, Bengaluru", "dates": "2026"},
+    {"degree": "Bachelor of Computer Applications (BCA)", "institution": "SDVS Sangh's BCA College, Sankeshwar", "dates": "2023"}
+  ],
+  "projects": []
+}

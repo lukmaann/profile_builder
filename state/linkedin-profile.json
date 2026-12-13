@@ -1,0 +1,73 @@
+{
+  "platform": "LinkedIn",
+  "account_owner": "Lukmaan Dastgir Nadaf",
+  "profile_url": "https://www.linkedin.com/in/lukmaann/",
+  "last_verified": "2026-12-13",
+  "profile_status": "Signed-in profile reviewed; full display name and corrected SC-500 credential wording saved",
+  "profile": {
+    "display_name": "Lukmaan Dastgir Nadaf",
+    "headline": "Security managed services associate @Accenture Identity & Access Management (IAM) | Microsoft Entra ID | Active Directory | IAM Operations | User Lifecycle Management | Access Management | MFA | Conditional Access | PIM",
+    "location": "Bengaluru, Karnataka, India",
+    "current_role_as_stated": "Security Managed Services Associate at Accenture, supporting IAM operations for a global client",
+    "about_focus": [
+      "IAM Operations",
+      "Microsoft Entra ID",
+      "Active Directory",
+      "Identity administration",
+      "User lifecycle management",
+      "Access control"
+    ],
+    "career_direction": [
+      "IAM Operations",
+      "IAM Engineer",
+      "Identity Security Engineer",
+      "Identity Red Team Specialist"
+    ],
+    "top_skills": [
+      "Active Directory",
+      "Microsoft Entra ID",
+      "Cloud Security",
+      "Identity and Access Management (IAM)",
+      "Identity Governance"
+    ],
+    "certifications": [
+      "Microsoft Certified: Identity and Access Administrator Associate (SC-300)",
+      "Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)"
+    ],
+    "open_to_work": {
+      "audience": "Recruiters only",
+      "location": "Bengaluru",
+      "workplace_types": [
+        "On-site",
+        "Hybrid"
+      ]
+    },
+    "experience_and_education_sections": "No dedicated Experience or Education sections were visible in the inspected profile snapshot; Accenture and PES University appear in the intro card."
+  },
+  "history": [
+    {
+      "date": "2026-12-13",
+      "action": "Reviewed LinkedIn profile as the reference for cross-profile alignment.",
+      "fields_reviewed": [
+        "Display name",
+        "Headline",
+        "About",
+        "Top skills",
+        "Career direction",
+        "Open to work"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "action": "Updated display name to Lukmaan Dastgir Nadaf and corrected the SC-500 credential title in About using Microsoft's official credential name.",
+      "fields_changed": [
+        "Display name",
+        "About"
+      ]
+    }
+  ],
+  "alignment_notes": [
+    "A recent SC-500 certification post used Cloud and AI Security Engineer Associate; the About section had an outdated AI Cloud Security Associate label and has been corrected.",
+    "LinkedIn's dedicated Experience and Education sections were not visible during inspection, so those details continue to use the supplied resume and verified Naukri records."
+  ]
+}
