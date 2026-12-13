@@ -1,4 +1,4 @@
-# Lukmaan Dastgir Nadaf — Resume & Profile Workspace
+# profile_builder
 
 This folder is the working home for Lukmaan's personal resume and professional profile updates. Keep profile state and edit history current before starting each new revision so the next pass can focus on changes since the last saved version.
 
