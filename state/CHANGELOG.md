@@ -4,7 +4,8 @@
 
 - Created LinkedIn and X post folders with separate draft and published archives.
 - Added a reviewed-first workflow and prepared an IAM introduction draft for X using verified profile information.
-- X account access and setup are not yet verified; the post remains unpublished pending review.
+- Verified the existing X account (@lukmaannadaf) and aligned its display name and bio with the IAM-focused LinkedIn profile.
+- Saved a 225-character X draft; it remains unpublished pending review.
 
 ## 2026-12-13 — LinkedIn reference alignment
 

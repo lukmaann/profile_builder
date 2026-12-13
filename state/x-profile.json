@@ -1,25 +1,41 @@
 {
   "platform": "X",
   "account_owner": "Lukmaan Dastgir Nadaf",
-  "last_verified": null,
-  "profile_status": "Account not yet verified in browser",
-  "handle": null,
-  "profile_url": null,
+  "last_verified": "2026-12-13",
+  "profile_status": "Existing account verified in browser; display name and bio aligned with IAM profile",
+  "handle": "@lukmaannadaf",
+  "profile_url": "https://x.com/lukmaannadaf",
+  "display_name": "Lukmaan Dastgir Nadaf",
+  "bio": "Security Managed Services Associate @Accenture | IAM Operations | Microsoft Entra ID | Active Directory | User Lifecycle | Access Mgmt | MFA | PIM",
   "account_setup": {
-    "status": "Pending account access and setup review",
+    "status": "Existing account signed in and profile aligned",
     "credentials_stored": false
   },
   "posts": [
     {
       "draft_file": "posts/x/drafts/0001-iam-introduction.md",
-      "status": "Draft for review",
+      "status": "Draft pending user approval",
+      "character_count": 225,
       "published_url": null,
       "published_at": null
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-13",
+      "action": "Verified the existing X account, then aligned the display name and bio with LinkedIn and the IAM profile.",
+      "fields_changed": [
+        "Display name",
+        "Bio"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "action": "Prepared a concise IAM introduction post; left unpublished pending approval of the exact wording.",
+      "file": "posts/x/drafts/0001-iam-introduction.md"
+    }
+  ],
   "attention_items": [
-    "Confirm whether an X account already exists and is signed in.",
     "Review and approve the exact draft before publishing."
   ]
 }
