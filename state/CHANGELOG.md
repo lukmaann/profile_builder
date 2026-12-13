@@ -1,5 +1,11 @@
 # Change history
 
+## 2026-12-13 — Social post workspace setup
+
+- Created LinkedIn and X post folders with separate draft and published archives.
+- Added a reviewed-first workflow and prepared an IAM introduction draft for X using verified profile information.
+- X account access and setup are not yet verified; the post remains unpublished pending review.
+
 ## 2026-12-13 — LinkedIn reference alignment
 
 - Reviewed the signed-in LinkedIn headline, About section, top skills, career direction, and Open to Work settings as the reference for a consistent IAM identity.

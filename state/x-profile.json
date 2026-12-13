@@ -1,0 +1,25 @@
+{
+  "platform": "X",
+  "account_owner": "Lukmaan Dastgir Nadaf",
+  "last_verified": null,
+  "profile_status": "Account not yet verified in browser",
+  "handle": null,
+  "profile_url": null,
+  "account_setup": {
+    "status": "Pending account access and setup review",
+    "credentials_stored": false
+  },
+  "posts": [
+    {
+      "draft_file": "posts/x/drafts/0001-iam-introduction.md",
+      "status": "Draft for review",
+      "published_url": null,
+      "published_at": null
+    }
+  ],
+  "history": [],
+  "attention_items": [
+    "Confirm whether an X account already exists and is signed in.",
+    "Review and approve the exact draft before publishing."
+  ]
+}
