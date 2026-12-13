@@ -47,3 +47,7 @@ When Lukmaan provides the source resume and tailoring prompt, use those as the c
 Before editing a profile, read its state file and recent changelog entries. After saving and verifying changes in the profile UI, update the state snapshot and append a dated changelog entry. Record fields left untouched or awaiting user facts, such as salary, dates, credential validity, and resume source material. Never store passwords, OTPs, or private account credentials here.
 
 Additional platforms should get their own state file, for example `state/linkedin-profile.json`, using the same structure as the Naukri file.
+
+## Git workflow
+
+This workspace is tracked in the local Git repository. After each completed resume or profile update, include its editable source, generated files, relevant profile state, and changelog entry in a commit. Keep generated deliverables and supplied source resumes tracked unless Lukmaan asks otherwise.
