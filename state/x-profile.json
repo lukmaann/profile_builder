@@ -18,6 +18,41 @@
       "character_count": 225,
       "published_url": "https://x.com/lukmaannadaf/status/2132110287042236447",
       "published_at": "2026-12-13T19:18:24+05:30"
+    },
+    {
+      "published_file": "posts/x/published/2026-12-13-cloud-identity-account-takeover.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "published_url": "https://x.com/lukmaannadaf/status/2132118514513395723",
+      "published_at": "2026-12-13T19:55:00+05:30",
+      "post_count": 5
+    },
+    {
+      "published_file": "posts/x/published/2026-12-13-llmjacking-service-identity.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "published_url": "https://x.com/lukmaannadaf/status/2132118938075136133",
+      "published_at": "2026-12-13T19:55:00+05:30",
+      "post_count": 4
+    },
+    {
+      "published_file": "posts/x/published/2026-12-13-what-phishing-resistant-means.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "published_url": "https://x.com/lukmaannadaf/status/2132119142002254194",
+      "published_at": "2026-12-13T19:55:00+05:30",
+      "post_count": 4
+    },
+    {
+      "published_file": "posts/x/published/2026-12-13-revoking-access-is-more-than-disable.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "published_url": "https://x.com/lukmaannadaf/status/2132119257215553916",
+      "published_at": "2026-12-13T19:55:00+05:30",
+      "post_count": 4
+    },
+    {
+      "published_file": "posts/x/published/2026-12-13-risk-based-access-decisions.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "published_url": "https://x.com/lukmaannadaf/status/2132119489760329879",
+      "published_at": "2026-12-13T19:55:00+05:30",
+      "post_count": 5
     }
   ],
   "history": [
@@ -40,6 +75,25 @@
       "action": "Published the user-approved IAM introduction post and verified it appeared at the top of the account timeline.",
       "published_url": "https://x.com/lukmaannadaf/status/2132110287042236447",
       "file": "posts/x/published/2026-12-13-iam-introduction.md"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:55 Asia/Kolkata",
+      "action": "Published five user-approved IAM threads in Safari and verified the posts in the account timeline.",
+      "published_files": [
+        "posts/x/published/2026-12-13-cloud-identity-account-takeover.md",
+        "posts/x/published/2026-12-13-llmjacking-service-identity.md",
+        "posts/x/published/2026-12-13-what-phishing-resistant-means.md",
+        "posts/x/published/2026-12-13-revoking-access-is-more-than-disable.md",
+        "posts/x/published/2026-12-13-risk-based-access-decisions.md"
+      ],
+      "published_urls": [
+        "https://x.com/lukmaannadaf/status/2132118514513395723",
+        "https://x.com/lukmaannadaf/status/2132118938075136133",
+        "https://x.com/lukmaannadaf/status/2132119142002254194",
+        "https://x.com/lukmaannadaf/status/2132119257215553916",
+        "https://x.com/lukmaannadaf/status/2132119489760329879"
+      ]
     }
   ],
   "attention_items": []
