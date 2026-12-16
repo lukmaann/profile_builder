@@ -53,6 +53,41 @@
       "published_url": "https://x.com/lukmaannadaf/status/2132119489760329879",
       "published_at": "2026-12-13T19:55:00+05:30",
       "post_count": 5
+    },
+    {
+      "published_file": "posts/x/published/2026-12-14-bedrock-iam-key-abuse.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "character_count": 236,
+      "published_url": "https://x.com/lukmaannadaf/status/2132329325752197185",
+      "published_at": "2026-12-14T09:50:00+05:30"
+    },
+    {
+      "published_file": "posts/x/published/2026-12-14-ai-proxy-oauth-token-risk.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "character_count": 269,
+      "published_url": "https://x.com/lukmaannadaf/status/2132329390860316977",
+      "published_at": "2026-12-14T09:50:00+05:30"
+    },
+    {
+      "published_file": "posts/x/published/2026-12-14-service-principal-credential-abuse.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "character_count": 271,
+      "published_url": "https://x.com/lukmaannadaf/status/2132329561526550616",
+      "published_at": "2026-12-14T09:50:00+05:30"
+    },
+    {
+      "published_file": "posts/x/published/2026-12-14-ci-bot-identity-blast-radius.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "character_count": 252,
+      "published_url": "https://x.com/lukmaannadaf/status/2132329661179064614",
+      "published_at": "2026-12-14T09:50:00+05:30"
+    },
+    {
+      "published_file": "posts/x/published/2026-12-14-old-service-keys-still-need-audit.md",
+      "status": "Published and verified in Safari X profile timeline",
+      "character_count": 214,
+      "published_url": "https://x.com/lukmaannadaf/status/2132329742410174524",
+      "published_at": "2026-12-14T09:50:00+05:30"
     }
   ],
   "history": [
@@ -93,6 +128,51 @@
         "https://x.com/lukmaannadaf/status/2132119142002254194",
         "https://x.com/lukmaannadaf/status/2132119257215553916",
         "https://x.com/lukmaannadaf/status/2132119489760329879"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "09:50 Asia/Kolkata",
+      "action": "Published five user-approved, source-checked IAM posts in Safari and verified each on the account timeline.",
+      "published_files": [
+        "posts/x/published/2026-12-14-bedrock-iam-key-abuse.md",
+        "posts/x/published/2026-12-14-ai-proxy-oauth-token-risk.md",
+        "posts/x/published/2026-12-14-service-principal-credential-abuse.md",
+        "posts/x/published/2026-12-14-ci-bot-identity-blast-radius.md",
+        "posts/x/published/2026-12-14-old-service-keys-still-need-audit.md"
+      ],
+      "published_urls": [
+        "https://x.com/lukmaannadaf/status/2132329325752197185",
+        "https://x.com/lukmaannadaf/status/2132329390860316977",
+        "https://x.com/lukmaannadaf/status/2132329561526550616",
+        "https://x.com/lukmaannadaf/status/2132329661179064614",
+        "https://x.com/lukmaannadaf/status/2132329742410174524"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Reviewed high-engagement IAM posts on X, followed four relevant sources, and prepared three source-checked beginner-friendly IAM threads for wording review.",
+      "followed_accounts": [
+        "@Kostastsale",
+        "@DirectoryRanger",
+        "@fabian_bader",
+        "@SpecterOps"
+      ],
+      "already_followed_accounts_reviewed": [
+        "@PyroTek3",
+        "@NathanMcNulty"
+      ],
+      "research_file": "posts/x/creators.md",
+      "draft_directory": "posts/x/drafts/2026-12-14-threads"
+    },
+    {
+      "date": "2026-12-14",
+      "action": "Created three comic-style visual drafts and rewrote the corresponding IAM threads as short story-based explainers. Awaiting exact wording and image approval before publishing.",
+      "draft_directory": "posts/x/drafts/2026-12-14-threads",
+      "image_files": [
+        "posts/x/images/2026-12-14-device-code-phishing-comic.png",
+        "posts/x/images/2026-12-14-entra-sign-in-logs-comic.png",
+        "posts/x/images/2026-12-14-kerberoasting-comic.png"
       ]
     }
   ],
